@@ -58,7 +58,7 @@ const Countdown = () => {
 // ==========================================
 // 2. THE RSVP EVENT EXPERIENCE
 // ==========================================
-const RsvpExperience = ({ audioRef }: { audioRef: React.RefObject<HTMLAudioElement> }) => {
+const RsvpExperience = ({ audioRef }: { audioRef: React.RefObject<HTMLAudioElement | null> }) => {
   const [step, setStep] = useState<'intro' | 'choices' | 'attending' | 'declining' | 'complete'>('intro');
   const [guestCount, setGuestCount] = useState(1);
   const [meal, setMeal] = useState('');
